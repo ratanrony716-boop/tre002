@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roy Karmokar | Personal Website</tre002>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Official personal website of Roy Karmokar. Student, future trader, and learner.">
+  <meta name="keywords" content="Roy Karmokar, student, trader, Bangladesh">
+  <meta name="author" content="Roy Karmokar">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    nav {
+      text-align: center;
+      padding: 10px;
+      background: #334155;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e293b;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Roy Karmokar</h1>
+  <p>Student | Future Trader | Dream Big</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <div class="card">
+    <h2>About Me</h2>
+    <p>Hello! My name is Roy Karmokar. I am a class 10 student from Bangladesh. I want to become a successful trader in the future.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="card">
+    <h2>My Skills</h2>
+    <ul>
+      <li>Basic Computer Knowledge</li>
+      <li>Learning Trading</li>
+      <li>Creative Thinking</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Email: your-email@example.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Roy Karmokar. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
